@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.4
+
+- Add the Verified by Homebridge badge to the README.
+- Add PayPal as a donation option in Homebridge UI and under the repository's Sponsor button.
+- Add a PayPal support link to the README.
+
 ## 0.1.3
 
 - Fix Homebridge night-mode contrast for custom settings text, fields, help, tables, and buttons. Follow Homebridge's selected theme even when the operating system uses a different appearance.

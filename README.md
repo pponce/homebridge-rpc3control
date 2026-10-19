@@ -4,6 +4,8 @@
 
 # homebridge-rpc3control
 
+[![verified-by-homebridge](https://img.shields.io/badge/homebridge-verified-blueviolet?color=%23491F59&style=flat)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+
 ![BayTech RPC power distribution unit](https://raw.githubusercontent.com/pponce/homebridge-rpc3control/main/assets/BayTech-PDU-Shot.jpg)
 
 Bring one or more BayTech RPC power distribution units into Apple Home through Homebridge. Give each outlet a normal On/Off switch or a **Power-aware reboot** switch that uses the PDU's own power-cycle command.
@@ -191,3 +193,7 @@ Debug messages do not include credentials, raw Telnet conversations, or PDU-prov
 - **Another RPC model:** devices are assumed to share the RPC menu and native commands. Other models remain unverified; support for a configurable outlet count is not a guarantee of model compatibility.
 
 For help, [open a GitHub issue](https://github.com/pponce/homebridge-rpc3control/issues) with your PDU model, plugin version, Homebridge/Node versions, and relevant logs. Remove passwords and other private details before sharing.
+
+## Support
+
+If you find this plugin useful, you can support its development through [PayPal](https://paypal.me/pponcedeleon).
