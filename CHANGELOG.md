@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5
+
+- Add GitHub Sponsors alongside PayPal in Homebridge UI's Donate menu.
+- Display GitHub Sponsors and PayPal badges near the README logo.
+- Add GitHub Sponsors to the repository's Sponsor button while retaining PayPal.
+
 ## 0.1.4
 
 - Add the Verified by Homebridge badge to the README.

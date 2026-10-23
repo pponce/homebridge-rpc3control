@@ -5,6 +5,8 @@
 # homebridge-rpc3control
 
 [![verified-by-homebridge](https://img.shields.io/badge/homebridge-verified-blueviolet?color=%23491F59&style=flat)](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-ea4aaa?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/pponce)
+[![PayPal](https://img.shields.io/badge/PayPal-Donate-0070BA?style=flat&logo=paypal&logoColor=white)](https://paypal.me/pponcedeleon)
 
 ![BayTech RPC power distribution unit](https://raw.githubusercontent.com/pponce/homebridge-rpc3control/main/assets/BayTech-PDU-Shot.jpg)
 
@@ -196,4 +198,4 @@ For help, [open a GitHub issue](https://github.com/pponce/homebridge-rpc3control
 
 ## Support
 
-If you find this plugin useful, you can support its development through [PayPal](https://paypal.me/pponcedeleon).
+If you find this plugin useful, you can support its development through [GitHub Sponsors](https://github.com/sponsors/pponce) or [PayPal](https://paypal.me/pponcedeleon).
