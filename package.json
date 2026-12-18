@@ -1,7 +1,7 @@
 {
   "name": "homebridge-rpc3control",
   "displayName": "RPC PDU Control",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Direct Telnet control of BayTech RPC PDUs with power and power-aware native reboot switches",
   "type": "module",
   "main": "dist/index.js",
@@ -42,7 +42,7 @@
     }
   ],
   "engines": {
-    "node": "^22.13.0 || ^24.0.0",
+    "node": "^22.13.0 || ^24.0.0 || ^26.0.0",
     "homebridge": "^1.8.0 || ^2.0.0"
   },
   "scripts": {

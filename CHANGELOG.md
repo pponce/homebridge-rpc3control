@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6
+
+- Declare compatibility with Node.js 26.x in Homebridge.
+- Run the plugin test suite on Node.js 26 in CI.
+
 ## 0.1.5
 
 - Add GitHub Sponsors alongside PayPal in Homebridge UI's Donate menu.

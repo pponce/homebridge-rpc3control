@@ -24,7 +24,7 @@ Same sturdy metal box. Same satisfying relay clicks. A few decidedly modern part
 
 ## Installation
 
-Requires Homebridge 1.8+ within version 1, or Homebridge 2.x, with Node.js 22.13+ within version 22, or Node.js 24. Homebridge must be able to reach the PDU on your local network, normally TCP port 23. No Python, Pexpect, Script2, or separate Telnet program is required.
+Requires Homebridge 1.8+ within version 1, or Homebridge 2.x, with Node.js 22.13+ within version 22, Node.js 24.x, or Node.js 26.x. Homebridge must be able to reach the PDU on your local network, normally TCP port 23. No Python, Pexpect, Script2, or separate Telnet program is required.
 
 ### Homebridge UI
 
